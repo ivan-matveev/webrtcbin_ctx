@@ -1,0 +1,5 @@
+webrtcbin_ctx
+=============
+
+Wraps gstreamer webrtcbin to allow synchronious webrtcbin usage.
+For code example see link:webrtcbin_ctx_demo.cpp[webrtcbin_ctx_demo.cpp])
